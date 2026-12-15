@@ -1,0 +1,26 @@
+# Família Andrade — quadro da geladeira
+membro|Ana|01-10
+membro|Bruno|12-25
+membro|Clara|06-03
+membro|Davi|12-18
+tarefa|Lavar a louça|Ana|2|feita
+tarefa|Passar aspirador|Bruno|3|feita
+tarefa|Regar as plantas|Clara|1|feita
+tarefa|Levar o lixo|Davi|1|feita
+tarefa|Fazer a feira|Ana|3|feita
+tarefa|Limpar o banheiro|Bruno|3|aberta
+tarefa|Organizar a despensa|Clara|2|feita
+tarefa|Trocar a lâmpada da sala|Davi|2|aberta
+tarefa|Preparar o jantar|Ana|3|feita
+tarefa|Lavar o carro|Bruno|2|aberta
+compromisso|seg|19:00|Jantar em família|todos
+compromisso|ter|17:30|Futebol do Davi|Davi
+compromisso|qua|20:00|Clube de leitura|Ana
+compromisso|qui|18:00|Aula de piano|Clara
+compromisso|sex|19:30|Noite de filme|todos
+compromisso|sab|09:00|Feira e mercado|Ana e Bruno
+compromisso|dom|12:00|Almoço na casa da vó|todos
+memoria|2026-11-02|Piquenique no parque com direito a pipa
+memoria|2026-10-12|Primeiro bolo de cenoura da Clara
+memoria|2026-12-06|Montamos a árvore de Natal ouvindo vinil
+memoria|2026-08-23|Viagem de carro para a serra
