@@ -1,0 +1,18 @@
+[package]
+name = "ara544"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 544 Família — agenda, tarefas e memórias da casa, local e privado, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara544"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara544"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
